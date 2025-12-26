@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.2.9">
+  <diagram name="Página-1" id="lpqrbm_1f4LmuRMnZ7Lu">
+    <mxGraphModel dx="872" dy="465" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-3" edge="1" parent="1" source="QQ3gq2Q9aRFkxVwR30ui-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QQ3gq2Q9aRFkxVwR30ui-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-5" edge="1" parent="1" source="QQ3gq2Q9aRFkxVwR30ui-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QQ3gq2Q9aRFkxVwR30ui-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="Mostrar mensaje: &quot;Por favor, ingrese el radio del círculo:&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="180" x="320" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-7" edge="1" parent="1" source="QQ3gq2Q9aRFkxVwR30ui-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QQ3gq2Q9aRFkxVwR30ui-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="Definir y asignar a la variable area el resultado de π * radio^2" vertex="1">
+          <mxGeometry height="80" width="160" x="330" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-9" edge="1" parent="1" source="QQ3gq2Q9aRFkxVwR30ui-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QQ3gq2Q9aRFkxVwR30ui-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="Mostrar mensaje: &quot;El área del círculo con radio&quot;, radio, &quot;es: &quot;, area" vertex="1">
+          <mxGeometry height="100" width="190" x="315" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ3gq2Q9aRFkxVwR30ui-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="585" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
